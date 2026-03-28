@@ -9,7 +9,8 @@
 </p>
 <ul type=”A”>
   <li>Desarrollador.</li>
-  <li>Estudiante de ingenieria electrica en la Universidad Nacional de Colombia.</li>
+  <li>Desarrollador de sistemas embebidos.</li>
+  <li>Estudiante de doble titulación en ingenieria electrica y ingeniería electrónica en la Universidad Nacional de Colombia.</li>
   <li>Ex-Lider de desarrollo en <a href="http://colombianvirtualreality.com">CVR</a></li>
   <li>Adicto a aprender cosas nuevas.</li>
 </ul>
